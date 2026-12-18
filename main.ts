@@ -9,6 +9,16 @@
 // The fourth visit is specific enough to feel witnessed, not generic.
 // No new cheese has arrived: that flat fact is the whole tragedy.
 // Pretending this is research lets the human keep a shred of dignity.
+// A cold light, a humming door seal, and a witness who never blinks:
+// that is the stage this little confession is performed on.
+// Cheese is the perfect prop because it waits, patient and unchanged,
+// while the visitor keeps returning with fresh hope and old hunger.
+// Nobody opens a fridge four times for information; they open it
+// hoping the contents have quietly improved since the last look.
+// Calling that research is the last polite fiction available at 1 a.m.
+// The family-update voice keeps it warm instead of accusatory,
+// so the shame lands softly and the joke stays likeable.
+// One sentence, one scene, one small human ritual exposed.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
