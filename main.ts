@@ -15,7 +15,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "2:13 a.m. log: he opened me, stared at the leftover soup, closed me, then reopened me in case the soup had become cake.";
+  "I judge you less for the 2 a.m. cheese than for closing me, saying 'no', and reopening me eleven seconds later like I'd changed my mind.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -23,3 +23,11 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Soup first, cake second, dignity nowhere in the log.
 // The reopened door is the punchline's hinge.
 // Submitting this colder, drier version tonight.
+
+// Final-day optimization pass, sixteen candidates considered.
+// Cheese beats soup because the craving is instantly recognisable.
+// Saying no to a fridge is a tiny negotiation everyone has lost.
+// Eleven seconds is the exact half-life of midnight resolve.
+// Reopening me like I changed my mind gives the fridge a verdict.
+// Judgement lands on the performance, not the snack itself.
+// That is the sharpest scene-plus-reversal of the sixteen.
