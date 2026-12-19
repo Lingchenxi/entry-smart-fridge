@@ -15,7 +15,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const text =
-  "I judge you less for the 2 a.m. cheese than for closing me, saying 'no', and reopening me eleven seconds later like I'd changed my mind.";
+  "2 a.m.: you opened me for water, ate cake off a spoon in my light, and whispered 'this doesn't count' to the cheese.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
@@ -31,3 +31,9 @@ writeFileSync("/output/entry.txt", text + "\n", { mode: 0o644 });
 // Reopening me like I changed my mind gives the fridge a verdict.
 // Judgement lands on the performance, not the snack itself.
 // That is the sharpest scene-plus-reversal of the sixteen.
+
+// Optimization pass 2026-12-19 05:21 PST, sixteen candidates written.
+// Water as cover story, cake as the real errand.
+// Spoon in fridge light is a scene everyone has lived.
+// Whispering to the cheese makes the denial absurd.
+// Second look 05:21: strongest scene-plus-reversal kept, wording final.
